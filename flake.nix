@@ -35,6 +35,7 @@
           })
           protonup-qt
           claude-code
+          wowup-cf
           ;
       };
     in
