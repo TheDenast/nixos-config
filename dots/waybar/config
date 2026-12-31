@@ -138,8 +138,9 @@
   },
   "custom/fan": {
     "format": "{}",
-    "exec": "[ -f /tmp/fan_state ] && echo ' 󱑮 ' || echo ' 󱜝 '",
+    "exec": "[ -f /tmp/fan_state ] && echo '󱑮' || echo '󱜝'",
     "interval": 2,
+    "signal": 8,
     "on-click": "~/.config/waybar/fan_state.sh"
   },
   "mpris": {

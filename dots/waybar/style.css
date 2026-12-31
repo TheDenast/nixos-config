@@ -2,7 +2,7 @@
 * {
   border: none;
   border-radius: 0;
-  font-family: "JetBrainsMonoNL Nerd Font Mono";
+  font-family: "JetBrainsMonoNL Nerd Font Mono", "Font Awesome 7 Free Solid"; /* the latter has the battery plug icons */
   font-size: 14pt;
   min-height: 18pt;
   font-weight: 400;
@@ -77,7 +77,7 @@ window#waybar {
   border: none;
   border-radius: 5px;
   padding: 0 10px;
-  font-family: "JetBrainsMonoNL Nerd Font";
+  font-family: "JetBrainsMonoNL Nerd Font Propo"; /* icon as wide as its glyph, so it stays centered */
 }
 
 #custom-fan:hover {
