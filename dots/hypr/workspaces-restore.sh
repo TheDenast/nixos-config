@@ -6,6 +6,6 @@ get_monitor_name() {
 dell_monitor=$(get_monitor_name "Xiaomi")
 
 for i in {1..10}; do
-    hyprctl dispatch moveworkspacetomonitor $i $dell_monitor
+    hyprctl dispatch "hl.dsp.workspace.move({ workspace = \"$i\", monitor = \"$dell_monitor\" })"
     echo "Moved workspace $i to monitor  $dell_monitor"
 done

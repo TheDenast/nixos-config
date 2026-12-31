@@ -1,17 +1,17 @@
 swipe:
   3:
     left:
-      command: 'hyprctl dispatch workspace m-1'
+      command: "hyprctl dispatch 'hl.dsp.focus({ workspace = \"m-1\" })'"
       threshold: 0.2
     right:
-      command: 'hyprctl dispatch workspace m+1'
+      command: "hyprctl dispatch 'hl.dsp.focus({ workspace = \"m+1\" })'"
       threshold: 0.2
   4:
     left:
-      command: 'hyprctl dispatch changegroupactive b'
+      command: "hyprctl dispatch 'hl.dsp.group.prev()'"
       threshold: 0.4
     right:
-      command: 'hyprctl dispatch changegroupactive f'
+      command: "hyprctl dispatch 'hl.dsp.group.next()'"
       threshold: 0.4
 interval:
   swipe: 0.5

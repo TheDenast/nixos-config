@@ -13,14 +13,14 @@ home_monitor=$(get_monitor_name "LG")
 # Check if we're at work (both monitors present)
 if [[ -n "$hp_monitor" && -n "$dell_monitor" ]]; then
   echo "at work"
-  hyprctl keyword monitor "${dell_monitor},1920x1080@60,0x0,1"
-  hyprctl keyword monitor "${hp_monitor},1600x900@60,1920x0,1,transform,3"
-  hyprctl keyword monitor "${laptop_monitor},2880x1920@120,0x1080,2"
+  hyprctl eval "hl.monitor({ output = \"${dell_monitor}\", mode = \"1920x1080@60\", position = \"0x0\", scale = 1 })"
+  hyprctl eval "hl.monitor({ output = \"${hp_monitor}\", mode = \"1600x900@60\", position = \"1920x0\", scale = 1, transform = 3 })"
+  hyprctl eval "hl.monitor({ output = \"${laptop_monitor}\", mode = \"2880x1920@120\", position = \"0x1080\", scale = 2 })"
 elif [[ -n "$home_monitor" ]]; then
   echo "at home"
-  hyprctl keyword monitor "${home_monitor},2560x1440@144,0x0,1"
-  hyprctl keyword monitor "${laptop_monitor},disabled"
+  hyprctl eval "hl.monitor({ output = \"${home_monitor}\", mode = \"2560x1440@144\", position = \"0x0\", scale = 1 })"
+  hyprctl eval "hl.monitor({ output = \"${laptop_monitor}\", disabled = true })"
 else
   echo "standalone"
-  hyprctl keyword monitor "${laptop_monitor},2880x1920@120,0x0,2"
+  hyprctl eval "hl.monitor({ output = \"${laptop_monitor}\", mode = \"2880x1920@120\", position = \"0x0\", scale = 2 })"
 fi

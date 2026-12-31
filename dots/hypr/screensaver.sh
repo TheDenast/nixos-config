@@ -12,7 +12,9 @@ else
 
   # Loop through each monitor and launch the screensaver
   for monitor in $monitors; do
-    hyprctl dispatch exec "[monitor $monitor; fullscreen; opacity 0.8 override; animation popin 50%] \
-        kitty --class cmatrix_screensaver -e sh -c 'sleep 0.5 && cmatrix -C blue -u 9 -b'"
+    hyprctl dispatch "hl.dsp.exec_cmd(
+        [[kitty --class cmatrix_screensaver -e sh -c 'sleep 0.5 && cmatrix -C blue -u 9 -b']],
+        { monitor = \"$monitor\", fullscreen = true, opacity = \"0.8 override\", animation = \"popin 50%\" }
+    )"
   done
 fi
