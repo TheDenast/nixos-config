@@ -37,7 +37,8 @@
       "urgent": "",
       "default": ""
     },
-    "sort-by-number": true
+    "sort-by-number": true,
+    "tooltip": false
   },
   "clock": {
     "locale": "en_GB.UTF-8",
