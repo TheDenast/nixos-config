@@ -16,7 +16,7 @@
     # Productivity
     obsidian # notes / knowledge base
     localsend # file sharing app
-    libreoffice-qt6-still # office suit
+    libreoffice-qt6-fresh # office suit
     anki # word repetition software
 
     # Media

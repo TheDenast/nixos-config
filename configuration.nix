@@ -1,4 +1,4 @@
-{ ... }:
+{ lib, ... }:
 
 {
   imports = [
@@ -52,6 +52,9 @@
   # needed for qemu & virt-manager virtualisation
   virtualisation.spiceUSBRedirection.enable = true;
   virtualisation.libvirtd.enable = true;
+  # libvirtd module unconditionally puts cloud-hypervisor on virtchd's PATH;
+  # it's unused here (qemu only) and currently marked insecure
+  systemd.services.virtchd.path = lib.mkForce [ ];
 
   virtualisation.podman = {
     enable = true;
