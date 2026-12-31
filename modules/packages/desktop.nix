@@ -40,7 +40,6 @@
     openrazer-daemon # allows to use razer devices
 
     # Theming
-    gtk2
     gtk3
     dracula-theme # dracula gtk theme
     dracula-icon-theme # icons for gtk

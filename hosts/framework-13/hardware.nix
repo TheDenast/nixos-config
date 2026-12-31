@@ -35,7 +35,6 @@
     "udev.log_priority=3"
   ];
   boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
 
   fileSystems."/" = {
     device = "/dev/mapper/luks-258f7838-387b-4f19-b0ed-ebe2678fdbe4";
